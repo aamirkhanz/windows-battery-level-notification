@@ -1,4 +1,6 @@
-# Battery Level Notification
+# Battery Level Notification for Windows
+
+**Platform: Windows 10 and 11 laptops only.** It does not run on macOS or Linux.
 
 A small Windows tray app that alerts you when your laptop battery is low, or charged enough to unplug. Alerts open full screen with a sound you choose, so they are hard to miss.
 
@@ -83,3 +85,7 @@ dist/      Ready-to-run download
 docs/      Screenshots
 source/    C# source, icon and build script
 ```
+
+## License
+
+[MIT](LICENSE)
